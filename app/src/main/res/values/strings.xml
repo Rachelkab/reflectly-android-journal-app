@@ -1,0 +1,28 @@
+<resources>
+    <!-- General UI Texts -->
+    <string name="app_name">Reflectly</string>
+    <string name="today">Today</string>
+    <string name="greeting_user">Hi, Stan!</string>
+    <string name="past_button">Today motive</string>
+    <string name="how_do_you_feel">How do you feel right now?</string>
+    <string name="how_do_you_feel_about_day">How do you feel about your day?</string>
+    <string name="date">February 20 2025</string>
+
+    <!-- Emojis Labels -->
+    <string name="joyful">Joyful</string>
+    <string name="excited">Excited</string>
+    <string name="content">Content</string>
+    <string name="angry">Angry</string>
+    <string name="sad">Sad</string>
+
+    <!-- Buttons -->
+    <string name="save_button">Save</string>
+    <string name="clear_button">Clear</string>
+
+    <!-- Other Texts -->
+    <string name="emoji_button_joyful">😊</string>
+    <string name="emoji_button_excited">😄</string>
+    <string name="emoji_button_content">😐</string>
+    <string name="emoji_button_angry">😡</string>
+    <string name="emoji_button_sad">😞</string>
+</resources>
